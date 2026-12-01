@@ -50,7 +50,7 @@ h1 em{color:#e2c99f;font-weight:normal}
 .steak:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent)}
 .steak-label{position:absolute;z-index:1;bottom:25px;left:28px;font:italic 22px Georgia,serif;color:#fff}
 .rule{height:1px;background:var(--line)}
-.screens{padding:100px 0 110px;background:#191715}
+.screens{padding:100px 0 90px;background:#191715}
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}
 .section-head p{max-width:350px;color:#bdb3a7;line-height:1.65;font-size:14px;margin:0 0 6px}
 .screen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
@@ -73,7 +73,9 @@ h1 em{color:#e2c99f;font-weight:normal}
 .screen-card h3{font:italic 19px Georgia,serif;margin:19px 0 6px}
 .screen-card p{font-size:12px;line-height:1.55;color:#bdb3a7;margin:0}
 .screens-note{margin-top:34px;padding:16px 18px;border:1px solid #ffffff20;color:#c6bbad;font-size:12px;line-height:1.6}
-.features{padding:92px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.features{padding:70px 0 92px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.features-head{grid-column:1/-1;margin-bottom:10px}
+.features-head h2{font:normal clamp(32px,4vw,46px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:10px 0 0}
 .feature .num{color:var(--gold);font-size:11px;letter-spacing:.2em}
 .feature h3{font:normal 25px Georgia,serif;margin:14px 0 10px}
 .feature p{color:#bdb3a7;font-size:14px;line-height:1.7;margin:0}
@@ -142,7 +144,7 @@ footer{padding:25px 0;color:#8f867b;font-size:11px;letter-spacing:.08em}
 \n</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="brand-main">LAS VEGAS<br>STEAKHOUSES</span><span class="brand-sub">CURATED. CLASSIC. UNFORGETTABLE.</span></a><nav class="navlinks"><a href="#guide">The guide</a><a href="#app">Explore the app</a><a href="#faq">FAQ</a><a href="#download">Download</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#"><span class="brand-main">LAS VEGAS<br>STEAKHOUSES</span><span class="brand-sub">CURATED. CLASSIC. UNFORGETTABLE.</span></a><nav class="navlinks"><a href="#guide">The guide</a><a href="#app">Explore the app</a><a href="#approach">The approach</a><a href="#faq">FAQ</a><a href="#download">Download</a></nav></div></header>
 <main>
 <section class="hero">
  <div class="wrap hero-inner">
@@ -170,14 +172,16 @@ footer{padding:25px 0;color:#8f867b;font-size:11px;letter-spacing:.08em}
   <div class="section-head"><div><div class="kicker">Inside the guide</div><h2 class="serif">Made for the way<br>you explore Vegas.</h2></div><p>Find a fit for the occasion, see where everything is, and get the details that help you choose with confidence.</p></div>
   <div class="screen-grid actual-screens">
    <article class="screen-card"><div class="app-shot"><img src="images/screen-discover.jpg" alt="Las Vegas Steakhouses app Discover screen"></div><h3>Start with the experience</h3><p>Browse by occasion, category, or price point.</p></article>
-   <article class="screen-card"><div class="app-shot"><img src="images/screen-map.jpg" alt="Las Vegas Steakhouses interactive map showing restaurant locations"></div><h3>See it on the map</h3><p>Explore 82 steakhouses across the Strip, Downtown, and beyond.</p></article>
+   <article class="screen-card"><div class="app-shot"><img src="images/screen-map.jpg" alt="Las Vegas Steakhouses interactive map showing restaurant locations"></div><h3>See it on the map</h3><p>Explore over 80 steakhouses across the Strip, Downtown, and beyond.</p></article>
    <article class="screen-card"><div class="app-shot"><img src="images/screen-detail.jpg" alt="Example Las Vegas Steakhouses restaurant detail page"></div><h3>Get beyond the basics</h3><p>Editorial profiles explain what makes each place worth a visit.</p></article>
    <article class="screen-card"><div class="app-shot"><img src="images/screen-knife.jpg" alt="Las Vegas Steakhouses Knife Showcase"></div><h3>A uniquely Vegas detail</h3><p>Explore the signature steak knives used around the city.</p></article>
   </div>
   
  </div>
 </section>
-<section class="wrap features">
+<div class="rule"></div>
+<section class="wrap features" id="approach">
+ <div class="features-head"><div class="kicker">The approach</div><h2 class="serif">Curated. Personal. Straightforward.</h2></div>
  <div class="feature"><div class="num">01 / CURATED</div><h3>Hand-written, not scraped</h3><p>Every profile is written to give you context — the history, the signature dishes, and the atmosphere.</p></div>
  <div class="feature"><div class="num">02 / PERSONAL</div><h3>Make it your guide</h3><p>Save favorites, add your own notes, and keep track of the places you want to try.</p></div>
  <div class="feature"><div class="num">03 / STRAIGHTFORWARD</div><h3>Pay once. Enjoy the guide.</h3><p>Explore four restaurants free. Unlock the complete guide with a single purchase — no subscription, no ads.</p></div>
